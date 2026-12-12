@@ -1,0 +1,26 @@
+{
+  "modelo_escolhido": "Random Forest",
+  "melhores_parametros_rf": {
+    "max_depth": 6,
+    "min_samples_leaf": 100
+  },
+  "ordem_arima": [
+    0,
+    0,
+    0
+  ],
+  "treino": [
+    "2022-01-29",
+    "2023-10-03"
+  ],
+  "teste": [
+    "2023-10-04",
+    "2024-01-01"
+  ],
+  "linhas_treino": 61300,
+  "linhas_teste": 9000,
+  "tercis_treino": [
+    65.0,
+    164.0
+  ]
+}
