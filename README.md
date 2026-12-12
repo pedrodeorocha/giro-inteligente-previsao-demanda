@@ -61,9 +61,10 @@ O notebook discute também as limitações (base sintética e não brasileira, d
 ├── GS_GiroInteligente_Completo.ipynb   notebook principal: EDA, preparação, modelagem e painel
 ├── dados/
 │   └── retail_store_inventory.csv      base original do Kaggle
+├── .streamlit/config.toml             tema do painel
 ├── painel/                             painel interativo em Streamlit
 │   ├── app.py
-│   ├── requirements.txt
+│   ├── requirements.txt              dependências do painel
 │   └── resultados/                     métricas e previsões que o painel lê
 └── requirements.txt
 ```
@@ -84,9 +85,8 @@ jupyter notebook GS_GiroInteligente_Completo.ipynb
 **Painel:**
 
 ```bash
-cd painel
-pip install -r requirements.txt
-streamlit run app.py
+pip install -r painel/requirements.txt
+streamlit run painel/app.py
 ```
 
 O painel lê os arquivos de `painel/resultados/`, gerados pela seção 2.10 do notebook. Para atualizá-los, rode o notebook de novo a partir da pasta do repositório.
