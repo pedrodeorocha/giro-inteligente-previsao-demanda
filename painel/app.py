@@ -1,6 +1,6 @@
-"""Giro Inteligente — painel de resultados da Parte 2 (modelagem).
+"""Giro Inteligente — painel de resultados da modelagem.
 
-Lê os arquivos que o notebook GS_GiroInteligente_Parte2_Modelagem.ipynb salva em resultados/
+Lê os arquivos que a seção 2.10 do notebook GS_GiroInteligente_Completo.ipynb salva em resultados/
 e mostra as métricas, as previsões, a importância das variáveis, o ARIMA e um simulador de reposição.
 
 Para rodar:  streamlit run app.py
@@ -75,7 +75,7 @@ def carregar():
 
 
 if not (PASTA / "info.json").exists():
-    st.error("Pasta `resultados/` não encontrada. Rode o notebook da Parte 2 até a seção 10 "
+    st.error("Pasta `resultados/` não encontrada. Rode o notebook GS_GiroInteligente_Completo.ipynb até a seção 2.10 "
              "e coloque `app.py` na mesma pasta que `resultados/`.")
     st.stop()
 
@@ -353,4 +353,5 @@ with abas[5]:
 
 st.divider()
 st.caption("Fonte dos dados: Retail Store Inventory Forecasting Dataset (Anirudh Singh Chauhan, Kaggle, CC0), base "
-           "sintética. Resultados gerados pelo notebook GS_GiroInteligente_Parte2_Modelagem.ipynb.")
+           "sintética. Resultados gerados pelo notebook GS_GiroInteligente_Completo.ipynb · "
+           "[Código no GitHub](https://github.com/pedrodeorocha/giro-inteligente-previsao-demanda)")

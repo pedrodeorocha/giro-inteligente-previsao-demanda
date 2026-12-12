@@ -1,6 +1,7 @@
 # Giro Inteligente — previsão de demanda e recomendação de reposição
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedrodeorocha/giro-inteligente-previsao-demanda/blob/main/GS_GiroInteligente_Completo.ipynb)
+[![Abrir o painel](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://giro-inteligente.streamlit.app/)
 
 Projeto de Data Science que transforma o histórico de vendas e estoque de pequenos comércios em uma **previsão da venda do dia seguinte** e em um **pedido de reposição sugerido**, com estoque de segurança calibrado pelo erro do próprio modelo.
 
@@ -82,7 +83,7 @@ pip install -r requirements.txt
 jupyter notebook GS_GiroInteligente_Completo.ipynb
 ```
 
-**Painel:**
+**Painel:** a versão online está em **https://giro-inteligente.streamlit.app/**. Para rodar no computador:
 
 ```bash
 pip install -r painel/requirements.txt
