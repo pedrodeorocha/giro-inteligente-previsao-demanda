@@ -101,6 +101,10 @@ Python · pandas · NumPy · scikit-learn · statsmodels · Matplotlib · seabor
 - Calcular o estoque de segurança por item ou categoria, e não um valor único.
 - Prever a demanda acumulada até a entrega, quando o fornecedor leva mais de um dia.
 
+## Licença
+
+Código distribuído sob a licença [MIT](LICENSE). A base de dados em `dados/` é do Kaggle, publicada sob [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domínio público).
+
 ---
 
 *Desenvolvido originalmente como trabalho em grupo na Global Solution 2026 (FIAP). Este repositório reúne e organiza a versão final do projeto.*
