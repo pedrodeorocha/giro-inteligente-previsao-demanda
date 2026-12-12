@@ -89,7 +89,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-> **Observação:** os arquivos de `painel/resultados/` foram gerados por uma versão anterior da modelagem, antes da troca de `mes` e `semana_ano` pela codificação cíclica do calendário. Os números do painel podem diferir um pouco dos do notebook, principalmente na Regressão Linear.
+O painel lê os arquivos de `painel/resultados/`, gerados pela seção 2.10 do notebook. Para atualizá-los, rode o notebook de novo a partir da pasta do repositório.
 
 ## Tecnologias
 
